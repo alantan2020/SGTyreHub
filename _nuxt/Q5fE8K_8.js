@@ -1,0 +1,1 @@
+var e={updated:`2026-12-17`,validUntil:`2026-12-31`,source:`supplier price list`,gstIncluded:!0,size:`215/60R16`,items:[{model:`Yokohama BluEarth-Es ES32`,slug:`es32`,loadSpeed:`99V`,origin:`China`,price:120}]};export{e as t};

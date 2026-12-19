@@ -18,3 +18,9 @@ https://:project.pages.dev/*
   Cache-Control: no-store
 /my-car-config.json
   Cache-Control: no-store
+
+# 核销页：店员用页内扫码，需要相机（只开给本页）
+/redeem/*
+  ! Permissions-Policy
+  Permissions-Policy: camera=(self), microphone=(), geolocation=()
+  Cache-Control: no-store

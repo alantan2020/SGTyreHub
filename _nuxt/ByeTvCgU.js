@@ -1,1 +1,0 @@
-import{m as e}from"./CGnNX7B_.js";var t=e(`/tyres/yokohama-es32-tread.webp`),n=e(`/tyres/yokohama-es32-label.webp`);export{t as n,n as t};

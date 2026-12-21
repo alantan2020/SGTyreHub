@@ -8,6 +8,12 @@
 /_nuxt/*
   Cache-Control: public, max-age=31536000, immutable
 
+# 图片文件名不带哈希：缓存 7 天（默认只有 4 小时）。换图请换文件名
+/hero/*
+  Cache-Control: public, max-age=604800
+/tyres/*.webp
+  Cache-Control: public, max-age=604800
+
 # 预览/默认地址（*.pages.dev）不让搜索引擎收录，只有正式域名被收录
 https://:project.pages.dev/*
   X-Robots-Tag: noindex

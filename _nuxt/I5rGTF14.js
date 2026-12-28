@@ -1,0 +1,1 @@
+import{m as e}from"./CGnNX7B_.js";var t=e(`/tyres/honda-vezel-rear.webp`),n=e(`/tyres/yokohama-es32-vezel-wheel.webp`),r=e(`/tyres/yokohama-es32-vezel-fitted.webp`);export{n,t as r,r as t};

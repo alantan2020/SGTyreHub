@@ -1,0 +1,1 @@
+import{m as e}from"./DTcJtVps.js";var t=e(`/tyres/yokohama-es32-sidewall-name-size.webp`);export{t};

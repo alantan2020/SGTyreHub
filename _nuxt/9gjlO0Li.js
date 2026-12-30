@@ -1,0 +1,1 @@
+var e={code:`AXIUW`,price:80,until:`2027-01-31`,friendWord:`sgtyrehub`,d23Price:105};export{e as t};

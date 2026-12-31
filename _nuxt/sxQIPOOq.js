@@ -1,0 +1,1 @@
+import{m as e}from"./DTcJtVps.js";var t=e(`/battery-photos/amaron-85d23l.webp`);export{t};

@@ -1,0 +1,1 @@
+var e={updated:`2026-12-31`,validUntil:`2027-01-14`,source:`supplier price list`,gstIncluded:!0,size:`205/60R16`,items:[{model:`Yokohama ECOS ES31`,slug:`es31`,loadSpeed:`92H`,origin:`China`,price:119},{model:`Yokohama BluEarth-Es ES32`,slug:`es32`,loadSpeed:`92V`,origin:`China`,price:119}]};export{e as t};

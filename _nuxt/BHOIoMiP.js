@@ -1,0 +1,1 @@
+var e=(e,t)=>t.toLowerCase().startsWith(e.toLowerCase())?t:`${e} ${t}`;export{e as t};
